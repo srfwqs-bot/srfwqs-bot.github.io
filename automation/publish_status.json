@@ -14121,7 +14121,99 @@
         }
       },
       "created_at": "2026-12-01T01:22:08Z"
+    },
+    "https://wztj.893810.xyz/posts/2026-12-04-%E9%AA%97%E6%88%91%E4%B8%80%E8%BE%88%E5%AD%90/": {
+      "title": "骗我一辈子",
+      "source": "即将上映",
+      "date": "2026-12-04",
+      "file": "2026-12-04-骗我一辈子.md",
+      "platforms": {
+        "baijiahao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-04T07:36:22Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"baijiahao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"4320a120-7cdd-4962-a63b-27a3e796176b\",\"status\":\"queued\"}}",
+          "http_code": 200
+        },
+        "toutiao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-04T07:36:22Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"toutiao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"e0e05dcb-99e3-44c3-b92c-1eb121171a0c\",\"status\":\"queued\"}}",
+          "http_code": 200
+        }
+      },
+      "created_at": "2026-12-04T07:36:20Z"
+    },
+    "https://wztj.893810.xyz/posts/2026-12-04-%E6%88%B4%E9%AB%98%E4%B9%90%E4%B9%8B%E6%88%98-%E6%B7%AC%E7%82%BC%E6%97%B6%E4%BB%A3/": {
+      "title": "戴高乐之战：淬炼时代",
+      "source": "即将上映",
+      "date": "2026-12-04",
+      "file": "2026-12-04-戴高乐之战-淬炼时代.md",
+      "platforms": {
+        "baijiahao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-04T07:36:23Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"baijiahao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"f5e9ed71-0dfd-41c7-890b-e80eaa37d85c\",\"status\":\"queued\"}}",
+          "http_code": 200
+        },
+        "toutiao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-04T07:36:24Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"toutiao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"e4f25955-5fe6-428e-96c5-aa670bb49cb3\",\"status\":\"queued\"}}",
+          "http_code": 200
+        }
+      },
+      "created_at": "2026-12-04T07:36:20Z"
+    },
+    "https://wztj.893810.xyz/posts/2026-12-04-%E5%8B%87%E6%95%A2%E8%80%85%E6%B8%B8%E6%88%8F3-%E5%A4%B1%E6%8E%A7%E4%B8%96%E7%95%8C/": {
+      "title": "勇敢者游戏3：失控世界",
+      "source": "即将上映",
+      "date": "2026-12-04",
+      "file": "2026-12-04-勇敢者游戏3-失控世界.md",
+      "platforms": {
+        "baijiahao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-04T07:36:25Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"baijiahao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"33526e5f-b3fb-4226-9ff3-297e7193deb8\",\"status\":\"queued\"}}",
+          "http_code": 200
+        },
+        "toutiao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-04T07:36:25Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"toutiao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"5bc810f4-a20d-433e-92a3-510ab6da50b1\",\"status\":\"queued\"}}",
+          "http_code": 200
+        }
+      },
+      "created_at": "2026-12-04T07:36:20Z"
+    },
+    "https://wztj.893810.xyz/posts/2026-12-04-%E5%80%92-%E5%BF%8C-%E6%97%B6/": {
+      "title": "倒“忌”时",
+      "source": "即将上映",
+      "date": "2026-12-04",
+      "file": "2026-12-04-倒-忌-时.md",
+      "platforms": {
+        "baijiahao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-04T07:36:26Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"baijiahao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"effe0379-7aa1-4612-aafe-c0a92a9e97b5\",\"status\":\"queued\"}}",
+          "http_code": 200
+        },
+        "toutiao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-04T07:36:27Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"toutiao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"834f55c4-4bf8-4015-ae19-a4b717adc447\",\"status\":\"queued\"}}",
+          "http_code": 200
+        }
+      },
+      "created_at": "2026-12-04T07:36:20Z"
     }
   },
-  "updated_at": "2026-12-01T01:22:12Z"
+  "updated_at": "2026-12-04T07:36:27Z"
 }
