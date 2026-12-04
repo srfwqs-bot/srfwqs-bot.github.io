@@ -14213,7 +14213,214 @@
         }
       },
       "created_at": "2026-12-04T07:36:20Z"
+    },
+    "https://wztj.893810.xyz/posts/2026-12-04-%E9%BB%91%E6%A5%BC%E5%87%B6%E9%AD%82/": {
+      "title": "黑楼凶魂",
+      "source": "热映",
+      "date": "2026-12-04",
+      "file": "2026-12-04-黑楼凶魂.md",
+      "platforms": {
+        "baijiahao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-04T20:28:45Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"baijiahao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"fdc2f713-2340-4827-8374-6a5535d466e3\",\"status\":\"queued\"}}",
+          "http_code": 200
+        },
+        "toutiao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-04T20:28:46Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"toutiao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"4ceaca34-32a3-4620-bddf-2ee1261d5e2f\",\"status\":\"queued\"}}",
+          "http_code": 200
+        }
+      },
+      "created_at": "2026-12-04T20:28:44Z"
+    },
+    "https://wztj.893810.xyz/posts/2026-12-04-%E9%A9%AC%E6%96%AF%E5%85%8B/": {
+      "title": "马斯克",
+      "source": "高分推荐",
+      "date": "2026-12-04",
+      "file": "2026-12-04-马斯克.md",
+      "platforms": {
+        "baijiahao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-04T20:28:47Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"baijiahao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"9df2d0ca-3a9c-4f4b-8ec3-e157c229ae37\",\"status\":\"queued\"}}",
+          "http_code": 200
+        },
+        "toutiao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-04T20:28:48Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"toutiao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"0a9d2b7c-563a-411f-8ac1-3bb90e224fb2\",\"status\":\"queued\"}}",
+          "http_code": 200
+        }
+      },
+      "created_at": "2026-12-04T20:28:44Z"
+    },
+    "https://wztj.893810.xyz/posts/2026-12-04-%E8%94%93%E5%BB%B6/": {
+      "title": "蔓延",
+      "source": "热映",
+      "date": "2026-12-04",
+      "file": "2026-12-04-蔓延.md",
+      "platforms": {
+        "baijiahao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-04T20:28:49Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"baijiahao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"41682867-3cff-44f3-a9b5-a0df3e59a920\",\"status\":\"queued\"}}",
+          "http_code": 200
+        },
+        "toutiao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-04T20:28:50Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"toutiao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"20987872-f619-404e-947d-7fe0280727e3\",\"status\":\"queued\"}}",
+          "http_code": 200
+        }
+      },
+      "created_at": "2026-12-04T20:28:44Z"
+    },
+    "https://wztj.893810.xyz/posts/2026-12-04-%E7%8B%97%E7%8B%97%E7%9A%84%E5%AE%8C%E7%BE%8E%E5%9C%A3%E8%AF%9E%E8%8A%82/": {
+      "title": "狗狗的完美圣诞节",
+      "source": "高分推荐",
+      "date": "2026-12-04",
+      "file": "2026-12-04-狗狗的完美圣诞节.md",
+      "platforms": {
+        "baijiahao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-04T20:28:51Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"baijiahao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"7efcee39-b1a1-4f0a-aeac-78411f2b2e74\",\"status\":\"queued\"}}",
+          "http_code": 200
+        },
+        "toutiao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-04T20:28:51Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"toutiao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"61617d7c-15af-4374-8770-4c79108adf86\",\"status\":\"queued\"}}",
+          "http_code": 200
+        }
+      },
+      "created_at": "2026-12-04T20:28:44Z"
+    },
+    "https://wztj.893810.xyz/posts/2026-12-04-%E6%95%85%E5%9C%9F/": {
+      "title": "故土",
+      "source": "高分推荐",
+      "date": "2026-12-04",
+      "file": "2026-12-04-故土.md",
+      "platforms": {
+        "baijiahao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-04T20:28:52Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"baijiahao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"e02236e0-112f-4ce8-ae91-d1d8ce0d387c\",\"status\":\"queued\"}}",
+          "http_code": 200
+        },
+        "toutiao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-04T20:28:54Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"toutiao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"934e0508-69a2-4c60-bd9d-b3447e7deea0\",\"status\":\"queued\"}}",
+          "http_code": 200
+        }
+      },
+      "created_at": "2026-12-04T20:28:44Z"
+    },
+    "https://wztj.893810.xyz/posts/2026-12-04-%E6%88%91%E7%9A%84%E5%A6%BB%E5%AD%90%E5%93%AD%E4%BA%86/": {
+      "title": "我的妻子哭了",
+      "source": "高分推荐",
+      "date": "2026-12-04",
+      "file": "2026-12-04-我的妻子哭了.md",
+      "platforms": {
+        "baijiahao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-04T20:28:55Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"baijiahao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"51d12607-b288-4c8b-a628-82eb4ace45fd\",\"status\":\"queued\"}}",
+          "http_code": 200
+        },
+        "toutiao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-04T20:28:55Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"toutiao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"736704d4-3531-4807-b0b6-b18ea53f9cde\",\"status\":\"queued\"}}",
+          "http_code": 200
+        }
+      },
+      "created_at": "2026-12-04T20:28:44Z"
+    },
+    "https://wztj.893810.xyz/posts/2026-12-04-%E6%88%91%E4%BB%AC%E7%9A%84%E5%A4%AA%E7%A9%BA/": {
+      "title": "我们的太空",
+      "source": "即将上映",
+      "date": "2026-12-04",
+      "file": "2026-12-04-我们的太空.md",
+      "platforms": {
+        "baijiahao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-04T20:28:57Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"baijiahao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"4587f51e-9cb7-4177-8975-46771f660a15\",\"status\":\"queued\"}}",
+          "http_code": 200
+        },
+        "toutiao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-04T20:28:57Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"toutiao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"1f59a415-6799-4499-8c92-14b2d2905744\",\"status\":\"queued\"}}",
+          "http_code": 200
+        }
+      },
+      "created_at": "2026-12-04T20:28:44Z"
+    },
+    "https://wztj.893810.xyz/posts/2026-12-04-%E4%BA%94%E6%9C%88%E5%A4%A95525%E5%A4%A7%E7%94%B5%E5%BD%B1-%E6%98%A8%E6%97%A5%E9%87%8D%E7%8E%B0/": {
+      "title": "五月天5525大电影：昨日重现",
+      "source": "热映",
+      "date": "2026-12-04",
+      "file": "2026-12-04-五月天5525大电影-昨日重现.md",
+      "platforms": {
+        "baijiahao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-04T20:28:58Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"baijiahao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"b20cddf9-c001-46ba-a87f-d5594cd9c965\",\"status\":\"queued\"}}",
+          "http_code": 200
+        },
+        "toutiao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-04T20:28:59Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"toutiao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"1211aabc-e04a-4aa2-bb20-842a3dc76c44\",\"status\":\"queued\"}}",
+          "http_code": 200
+        }
+      },
+      "created_at": "2026-12-04T20:28:44Z"
+    },
+    "https://wztj.893810.xyz/posts/2026-12-04-%E4%B8%8D%E5%8F%AF%E9%80%BE%E8%B6%8A/": {
+      "title": "不可逾越",
+      "source": "即将上映",
+      "date": "2026-12-04",
+      "file": "2026-12-04-不可逾越.md",
+      "platforms": {
+        "baijiahao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-04T20:29:00Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"baijiahao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"6370014f-db11-41f8-be92-df4235f9c6ec\",\"status\":\"queued\"}}",
+          "http_code": 200
+        },
+        "toutiao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-04T20:29:01Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"toutiao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"8e6b4f26-57f9-4397-b222-d589d4067759\",\"status\":\"queued\"}}",
+          "http_code": 200
+        }
+      },
+      "created_at": "2026-12-04T20:28:44Z"
     }
   },
-  "updated_at": "2026-12-04T07:36:27Z"
+  "updated_at": "2026-12-04T20:29:01Z"
 }
