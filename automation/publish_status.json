@@ -14420,7 +14420,30 @@
         }
       },
       "created_at": "2026-12-04T20:28:44Z"
+    },
+    "https://wztj.893810.xyz/posts/2026-12-07-%E7%8E%8B%E4%BF%8A%E5%87%AF-%E5%BD%93-%E6%BD%AE%E6%B1%90%E6%BC%AB%E6%BA%A2-%E6%BC%94%E5%94%B1%E4%BC%9A/": {
+      "title": "王俊凯“当·潮汐漫溢”演唱会",
+      "source": "热映",
+      "date": "2026-12-07",
+      "file": "2026-12-07-王俊凯-当-潮汐漫溢-演唱会.md",
+      "platforms": {
+        "baijiahao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-07T06:52:01Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"baijiahao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"37e3e14a-546f-4e92-a665-105afb24dd5c\",\"status\":\"queued\"}}",
+          "http_code": 200
+        },
+        "toutiao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-07T06:52:02Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"toutiao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"085977be-697f-4ebc-9a7b-342e57db3e26\",\"status\":\"queued\"}}",
+          "http_code": 200
+        }
+      },
+      "created_at": "2026-12-07T06:52:00Z"
     }
   },
-  "updated_at": "2026-12-04T20:29:01Z"
+  "updated_at": "2026-12-07T06:52:02Z"
 }
