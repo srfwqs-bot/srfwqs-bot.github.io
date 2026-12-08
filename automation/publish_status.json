@@ -14489,7 +14489,76 @@
         }
       },
       "created_at": "2026-12-08T01:30:19Z"
+    },
+    "https://wztj.893810.xyz/posts/2026-12-08-%E8%A7%81%E6%98%A5%E5%A4%A9/": {
+      "title": "见春天",
+      "source": "即将上映",
+      "date": "2026-12-08",
+      "file": "2026-12-08-见春天.md",
+      "platforms": {
+        "baijiahao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-08T17:50:05Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"baijiahao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"6f4ff236-4bd4-433a-8c6f-d4ef1225a0a3\",\"status\":\"queued\"}}",
+          "http_code": 200
+        },
+        "toutiao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-08T17:50:06Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"toutiao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"cfc13b0f-0b43-4a6e-ac4d-618043dcca0a\",\"status\":\"queued\"}}",
+          "http_code": 200
+        }
+      },
+      "created_at": "2026-12-08T17:50:04Z"
+    },
+    "https://wztj.893810.xyz/posts/2026-12-08-%E5%B0%91%E5%B9%B4%E6%AD%8C%E8%A1%8C/": {
+      "title": "少年歌行",
+      "source": "即将上映",
+      "date": "2026-12-08",
+      "file": "2026-12-08-少年歌行.md",
+      "platforms": {
+        "baijiahao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-08T17:50:07Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"baijiahao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"41d8d5e5-3087-450e-88cd-d0e689b243f5\",\"status\":\"queued\"}}",
+          "http_code": 200
+        },
+        "toutiao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-08T17:50:08Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"toutiao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"292081e0-b6f5-4bf9-86ae-d37f8ba0562c\",\"status\":\"queued\"}}",
+          "http_code": 200
+        }
+      },
+      "created_at": "2026-12-08T17:50:04Z"
+    },
+    "https://wztj.893810.xyz/posts/2026-12-08-%E5%A5%87%E8%BF%B9%E7%94%B7%E5%AD%A9/": {
+      "title": "奇迹男孩",
+      "source": "即将上映",
+      "date": "2026-12-08",
+      "file": "2026-12-08-奇迹男孩.md",
+      "platforms": {
+        "baijiahao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-08T17:50:09Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"baijiahao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"1c632ea5-d73c-4008-849c-b95e227ab6b8\",\"status\":\"queued\"}}",
+          "http_code": 200
+        },
+        "toutiao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-08T17:50:10Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"toutiao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"758e10ca-bd50-4714-bd6d-35c59ce8f88b\",\"status\":\"queued\"}}",
+          "http_code": 200
+        }
+      },
+      "created_at": "2026-12-08T17:50:04Z"
     }
   },
-  "updated_at": "2026-12-08T01:30:23Z"
+  "updated_at": "2026-12-08T17:50:10Z"
 }
