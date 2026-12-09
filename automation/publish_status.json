@@ -14558,7 +14558,53 @@
         }
       },
       "created_at": "2026-12-08T17:50:04Z"
+    },
+    "https://wztj.893810.xyz/posts/2026-12-09-%E6%8E%AC%E6%B0%B4%E6%9C%88%E5%9C%A8%E6%89%8B/": {
+      "title": "掬水月在手",
+      "source": "热映",
+      "date": "2026-12-09",
+      "file": "2026-12-09-掬水月在手.md",
+      "platforms": {
+        "baijiahao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-09T20:09:47Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"baijiahao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"16feb4a3-6748-4f24-b65b-577612571dbe\",\"status\":\"queued\"}}",
+          "http_code": 200
+        },
+        "toutiao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-09T20:09:48Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"toutiao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"0b71d28e-0524-4abd-b4ff-4d16cb71717e\",\"status\":\"queued\"}}",
+          "http_code": 200
+        }
+      },
+      "created_at": "2026-12-09T20:09:46Z"
+    },
+    "https://wztj.893810.xyz/posts/2026-12-09-%E6%81%B0%E5%90%8C%E5%AD%A6%E5%B0%91%E5%B9%B4/": {
+      "title": "恰同学少年",
+      "source": "热映",
+      "date": "2026-12-09",
+      "file": "2026-12-09-恰同学少年.md",
+      "platforms": {
+        "baijiahao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-09T20:09:48Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"baijiahao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"3008da5d-3b8f-483f-802e-e873f75e3a34\",\"status\":\"queued\"}}",
+          "http_code": 200
+        },
+        "toutiao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-09T20:09:49Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"toutiao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"3d11a9a8-f16f-4eab-b716-9928723ebf8c\",\"status\":\"queued\"}}",
+          "http_code": 200
+        }
+      },
+      "created_at": "2026-12-09T20:09:46Z"
     }
   },
-  "updated_at": "2026-12-08T17:50:10Z"
+  "updated_at": "2026-12-09T20:09:49Z"
 }
