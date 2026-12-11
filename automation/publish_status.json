@@ -14604,7 +14604,145 @@
         }
       },
       "created_at": "2026-12-09T20:09:46Z"
+    },
+    "https://wztj.893810.xyz/posts/2026-12-11-%E9%99%84%E5%B8%A6%E4%BC%A4%E4%BA%A1/": {
+      "title": "附带伤亡",
+      "source": "高分推荐",
+      "date": "2026-12-11",
+      "file": "2026-12-11-附带伤亡.md",
+      "platforms": {
+        "baijiahao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-11T08:59:00Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"baijiahao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"0859ed6b-9eb4-4fa5-9dbe-0ef43d42725b\",\"status\":\"queued\"}}",
+          "http_code": 200
+        },
+        "toutiao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-11T08:59:01Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"toutiao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"18e10936-15a4-43c2-a3b4-2ee365f893c9\",\"status\":\"queued\"}}",
+          "http_code": 200
+        }
+      },
+      "created_at": "2026-12-11T08:58:59Z"
+    },
+    "https://wztj.893810.xyz/posts/2026-12-11-%E7%96%AF%E4%BA%86-%E6%88%91%E5%A5%B3%E5%8F%8B%E6%98%AF%E5%A5%B3%E6%80%A7%E4%B8%BB%E4%B9%89%E8%80%85/": {
+      "title": "疯了！我女友是女性主义者",
+      "source": "高分推荐",
+      "date": "2026-12-11",
+      "file": "2026-12-11-疯了-我女友是女性主义者.md",
+      "platforms": {
+        "baijiahao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-11T08:59:02Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"baijiahao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"18345572-8704-408a-91c0-83a7ed0fdab8\",\"status\":\"queued\"}}",
+          "http_code": 200
+        },
+        "toutiao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-11T08:59:03Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"toutiao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"810e7fcc-0d56-44d0-8a0d-bda1ebaf72e6\",\"status\":\"queued\"}}",
+          "http_code": 200
+        }
+      },
+      "created_at": "2026-12-11T08:58:59Z"
+    },
+    "https://wztj.893810.xyz/posts/2026-12-11-%E6%97%A0%E5%90%8D%E4%B9%8B%E8%BE%88-%E6%84%8F%E4%B9%89%E9%9D%9E%E5%87%A1/": {
+      "title": "无名之辈：意义非凡",
+      "source": "即将上映",
+      "date": "2026-12-11",
+      "file": "2026-12-11-无名之辈-意义非凡.md",
+      "platforms": {
+        "baijiahao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-11T08:59:04Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"baijiahao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"338d6464-4f61-463b-8412-17fe5e4c3a70\",\"status\":\"queued\"}}",
+          "http_code": 200
+        },
+        "toutiao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-11T08:59:04Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"toutiao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"9d131487-7a54-4832-89d2-10db486c7449\",\"status\":\"queued\"}}",
+          "http_code": 200
+        }
+      },
+      "created_at": "2026-12-11T08:58:59Z"
+    },
+    "https://wztj.893810.xyz/posts/2026-12-11-%E5%9C%B0%E6%AF%8D/": {
+      "title": "地母",
+      "source": "高分推荐",
+      "date": "2026-12-11",
+      "file": "2026-12-11-地母.md",
+      "platforms": {
+        "baijiahao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-11T08:59:05Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"baijiahao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"2f4bd64e-8554-4e13-a9b8-4b9cfc68dd13\",\"status\":\"queued\"}}",
+          "http_code": 200
+        },
+        "toutiao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-11T08:59:06Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"toutiao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"768ea98b-9ba0-4ccb-b92f-0a121c4b0c53\",\"status\":\"queued\"}}",
+          "http_code": 200
+        }
+      },
+      "created_at": "2026-12-11T08:58:59Z"
+    },
+    "https://wztj.893810.xyz/posts/2026-12-11-%E5%8F%A4%E5%AE%85%E8%80%81%E5%8F%8B%E8%AE%B0-%E5%B7%B4%E9%A1%BF%E5%BA%84%E5%9B%AD%E9%AC%BC%E4%B8%8A%E8%BA%AB/": {
+      "title": "古宅老友记：巴顿庄园鬼上身",
+      "source": "高分推荐",
+      "date": "2026-12-11",
+      "file": "2026-12-11-古宅老友记-巴顿庄园鬼上身.md",
+      "platforms": {
+        "baijiahao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-11T08:59:07Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"baijiahao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"f7f42d3c-c3cd-4916-9783-b2212edc08ee\",\"status\":\"queued\"}}",
+          "http_code": 200
+        },
+        "toutiao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-11T08:59:08Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"toutiao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"b3724505-edf1-4caa-b764-57ee87755de3\",\"status\":\"queued\"}}",
+          "http_code": 200
+        }
+      },
+      "created_at": "2026-12-11T08:58:59Z"
+    },
+    "https://wztj.893810.xyz/posts/2026-12-11-%E5%86%8D%E4%BC%9A%E9%95%BF%E6%B1%9F/": {
+      "title": "再会长江",
+      "source": "热映",
+      "date": "2026-12-11",
+      "file": "2026-12-11-再会长江.md",
+      "platforms": {
+        "baijiahao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-11T08:59:08Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"baijiahao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"6de20f0b-787c-44d1-9a0e-9161a757b42b\",\"status\":\"queued\"}}",
+          "http_code": 200
+        },
+        "toutiao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-11T08:59:09Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"toutiao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"734888b8-df0a-4888-86ea-c13a5d7c808d\",\"status\":\"queued\"}}",
+          "http_code": 200
+        }
+      },
+      "created_at": "2026-12-11T08:58:59Z"
     }
   },
-  "updated_at": "2026-12-09T20:09:49Z"
+  "updated_at": "2026-12-11T08:59:09Z"
 }
