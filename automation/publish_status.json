@@ -14742,7 +14742,30 @@
         }
       },
       "created_at": "2026-12-11T08:58:59Z"
+    },
+    "https://wztj.893810.xyz/posts/2026-12-14-%E6%9E%97%E5%86%B2-%E9%A3%8E%E9%9B%AA%E5%B1%B1%E7%A5%9E%E5%BA%99/": {
+      "title": "林冲：风雪山神庙",
+      "source": "热映",
+      "date": "2026-12-14",
+      "file": "2026-12-14-林冲-风雪山神庙.md",
+      "platforms": {
+        "baijiahao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-14T07:27:37Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"baijiahao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"65f5eed3-c6a8-40a9-812c-f8e19c6e21f1\",\"status\":\"queued\"}}",
+          "http_code": 200
+        },
+        "toutiao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-14T07:27:38Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"toutiao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"6c072653-feab-451c-8ef8-9d750fea1cd7\",\"status\":\"queued\"}}",
+          "http_code": 200
+        }
+      },
+      "created_at": "2026-12-14T07:27:36Z"
     }
   },
-  "updated_at": "2026-12-11T08:59:09Z"
+  "updated_at": "2026-12-14T07:27:38Z"
 }
