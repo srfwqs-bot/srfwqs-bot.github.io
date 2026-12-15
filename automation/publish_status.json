@@ -14765,7 +14765,53 @@
         }
       },
       "created_at": "2026-12-14T07:27:36Z"
+    },
+    "https://wztj.893810.xyz/posts/2026-12-15-%E6%98%8E%E5%A4%A9-%E4%BC%9A%E6%9B%B4%E5%A5%BD/": {
+      "title": "明天，会更好",
+      "source": "即将上映",
+      "date": "2026-12-15",
+      "file": "2026-12-15-明天-会更好.md",
+      "platforms": {
+        "baijiahao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-15T09:41:15Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"baijiahao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"297a40b2-760e-488a-b262-4652c59c00ee\",\"status\":\"queued\"}}",
+          "http_code": 200
+        },
+        "toutiao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-15T09:41:16Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"toutiao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"66beee9c-592c-40b5-a675-dd9c18666870\",\"status\":\"queued\"}}",
+          "http_code": 200
+        }
+      },
+      "created_at": "2026-12-15T09:41:13Z"
+    },
+    "https://wztj.893810.xyz/posts/2026-12-15-%E5%8C%BF%E5%90%8D%E7%8E%A9%E5%AE%B6/": {
+      "title": "匿名玩家",
+      "source": "即将上映",
+      "date": "2026-12-15",
+      "file": "2026-12-15-匿名玩家.md",
+      "platforms": {
+        "baijiahao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-15T09:41:17Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"baijiahao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"8a56877c-d549-4955-8902-559e8201577f\",\"status\":\"queued\"}}",
+          "http_code": 200
+        },
+        "toutiao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-15T09:41:17Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"toutiao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"f2c3a426-275e-4f18-932e-7f43177a39ba\",\"status\":\"queued\"}}",
+          "http_code": 200
+        }
+      },
+      "created_at": "2026-12-15T09:41:13Z"
     }
   },
-  "updated_at": "2026-12-14T07:27:38Z"
+  "updated_at": "2026-12-15T09:41:17Z"
 }
