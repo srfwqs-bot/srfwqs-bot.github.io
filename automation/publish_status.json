@@ -14834,7 +14834,30 @@
         }
       },
       "created_at": "2026-12-16T05:42:29Z"
+    },
+    "https://wztj.893810.xyz/posts/2026-12-17-%E4%BA%BA%E9%80%A2%E5%96%9C%E4%BA%8B/": {
+      "title": "人逢喜事",
+      "source": "即将上映",
+      "date": "2026-12-17",
+      "file": "2026-12-17-人逢喜事.md",
+      "platforms": {
+        "baijiahao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-17T21:52:50Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"baijiahao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"07316887-0a1f-44b2-98b0-47c0c5246352\",\"status\":\"queued\"}}",
+          "http_code": 200
+        },
+        "toutiao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-17T21:52:51Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"toutiao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"018723eb-debb-4cbe-9f91-69e139f0c310\",\"status\":\"queued\"}}",
+          "http_code": 200
+        }
+      },
+      "created_at": "2026-12-17T21:52:49Z"
     }
   },
-  "updated_at": "2026-12-16T05:42:31Z"
+  "updated_at": "2026-12-17T21:52:51Z"
 }
