@@ -14857,7 +14857,76 @@
         }
       },
       "created_at": "2026-12-17T21:52:49Z"
+    },
+    "https://wztj.893810.xyz/posts/2026-12-18-%E6%9A%AE%E5%85%89%E4%B9%8B%E5%9F%8E3-%E6%9C%88%E9%A3%9F/": {
+      "title": "暮光之城3：月食",
+      "source": "即将上映",
+      "date": "2026-12-18",
+      "file": "2026-12-18-暮光之城3-月食.md",
+      "platforms": {
+        "baijiahao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-18T04:26:45Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"baijiahao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"bdaf8aca-b0fa-44d6-aad3-a159c3b58289\",\"status\":\"queued\"}}",
+          "http_code": 200
+        },
+        "toutiao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-18T04:26:46Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"toutiao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"550f7a3e-d30e-4b17-bd60-b90bfb14d7a9\",\"status\":\"queued\"}}",
+          "http_code": 200
+        }
+      },
+      "created_at": "2026-12-18T04:26:44Z"
+    },
+    "https://wztj.893810.xyz/posts/2026-12-18-%E6%9A%AE%E5%85%89%E4%B9%8B%E5%9F%8E2-%E6%96%B0%E6%9C%88/": {
+      "title": "暮光之城2：新月",
+      "source": "即将上映",
+      "date": "2026-12-18",
+      "file": "2026-12-18-暮光之城2-新月.md",
+      "platforms": {
+        "baijiahao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-18T04:26:47Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"baijiahao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"520e662b-d5f4-41c6-afc4-bb543345d7d5\",\"status\":\"queued\"}}",
+          "http_code": 200
+        },
+        "toutiao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-18T04:26:48Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"toutiao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"6b9d3c89-bde3-4e8a-beeb-9a88b5c747f3\",\"status\":\"queued\"}}",
+          "http_code": 200
+        }
+      },
+      "created_at": "2026-12-18T04:26:44Z"
+    },
+    "https://wztj.893810.xyz/posts/2026-12-18-%E6%9A%AE%E5%85%89%E4%B9%8B%E5%9F%8E/": {
+      "title": "暮光之城",
+      "source": "即将上映",
+      "date": "2026-12-18",
+      "file": "2026-12-18-暮光之城.md",
+      "platforms": {
+        "baijiahao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-18T04:26:49Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"baijiahao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"9017508b-2ddf-40c8-90dc-6e8dca0f52ba\",\"status\":\"queued\"}}",
+          "http_code": 200
+        },
+        "toutiao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-18T04:26:50Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"toutiao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"e73cfc43-8773-46ca-9374-ba0507638a0f\",\"status\":\"queued\"}}",
+          "http_code": 200
+        }
+      },
+      "created_at": "2026-12-18T04:26:44Z"
     }
   },
-  "updated_at": "2026-12-17T21:52:51Z"
+  "updated_at": "2026-12-18T04:26:50Z"
 }
