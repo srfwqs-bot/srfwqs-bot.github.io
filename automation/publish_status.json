@@ -15064,7 +15064,30 @@
         }
       },
       "created_at": "2026-12-18T12:10:49Z"
+    },
+    "https://wztj.893810.xyz/posts/2026-12-22-%E6%88%B4%E9%AB%98%E4%B9%90%E4%B9%8B%E6%88%98-%E6%88%91%E5%86%99%E4%B8%8B%E4%BD%A0%E7%9A%84%E5%90%8D%E5%AD%97/": {
+      "title": "戴高乐之战：我写下你的名字",
+      "source": "即将上映",
+      "date": "2026-12-22",
+      "file": "2026-12-22-戴高乐之战-我写下你的名字.md",
+      "platforms": {
+        "baijiahao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-22T13:39:50Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"baijiahao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"284fd31b-48d9-4114-9ad5-71d3f9520708\",\"status\":\"queued\"}}",
+          "http_code": 200
+        },
+        "toutiao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-22T13:39:51Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"toutiao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"e67c0614-d549-4544-aa1b-f61ba61311c0\",\"status\":\"queued\"}}",
+          "http_code": 200
+        }
+      },
+      "created_at": "2026-12-22T13:39:49Z"
     }
   },
-  "updated_at": "2026-12-18T12:10:59Z"
+  "updated_at": "2026-12-22T13:39:51Z"
 }
