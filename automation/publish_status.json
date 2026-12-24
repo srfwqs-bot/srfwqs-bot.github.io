@@ -15087,7 +15087,30 @@
         }
       },
       "created_at": "2026-12-22T13:39:49Z"
+    },
+    "https://wztj.893810.xyz/posts/2026-12-24-%E5%A5%87%E5%A6%99%E8%90%8C%E5%8F%AF%E4%B9%8B%E9%B2%B8%E9%B1%BC%E5%AE%9D%E7%9F%B3%E4%BC%A0%E8%AF%B4/": {
+      "title": "奇妙萌可之鲸鱼宝石传说",
+      "source": "即将上映",
+      "date": "2026-12-24",
+      "file": "2026-12-24-奇妙萌可之鲸鱼宝石传说.md",
+      "platforms": {
+        "baijiahao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-24T05:18:10Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"baijiahao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"5a42f600-3622-40df-b183-29a3a95c3bcf\",\"status\":\"queued\"}}",
+          "http_code": 200
+        },
+        "toutiao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-24T05:18:11Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"toutiao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"9686ba7d-2b87-43bd-beed-4ab46d758d4c\",\"status\":\"queued\"}}",
+          "http_code": 200
+        }
+      },
+      "created_at": "2026-12-24T05:18:09Z"
     }
   },
-  "updated_at": "2026-12-22T13:39:51Z"
+  "updated_at": "2026-12-24T05:18:11Z"
 }
