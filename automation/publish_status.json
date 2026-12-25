@@ -15110,7 +15110,145 @@
         }
       },
       "created_at": "2026-12-24T05:18:09Z"
+    },
+    "https://wztj.893810.xyz/posts/2026-12-25-%E9%9B%B7-%E5%8F%A4%E6%81%A9-%E9%BB%91%E6%9A%97%E6%98%9F%E5%9F%8E/": {
+      "title": "雷·古恩：黑暗星城",
+      "source": "高分推荐",
+      "date": "2026-12-25",
+      "file": "2026-12-25-雷-古恩-黑暗星城.md",
+      "platforms": {
+        "baijiahao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-25T13:17:07Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"baijiahao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"f4d150ff-b9a6-494f-a26d-9ea28e0adec9\",\"status\":\"queued\"}}",
+          "http_code": 200
+        },
+        "toutiao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-25T13:17:08Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"toutiao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"1d86cc76-e295-40a2-b740-646099e6a35f\",\"status\":\"queued\"}}",
+          "http_code": 200
+        }
+      },
+      "created_at": "2026-12-25T13:17:06Z"
+    },
+    "https://wztj.893810.xyz/posts/2026-12-25-%E8%BF%B7%E9%BC%A0/": {
+      "title": "迷鼠",
+      "source": "高分推荐",
+      "date": "2026-12-25",
+      "file": "2026-12-25-迷鼠.md",
+      "platforms": {
+        "baijiahao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-25T13:17:08Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"baijiahao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"175084b6-2128-4f7c-8d53-c55b78a3fd65\",\"status\":\"queued\"}}",
+          "http_code": 200
+        },
+        "toutiao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-25T13:17:09Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"toutiao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"f9f29346-f4a3-4eba-8f96-53adae74b634\",\"status\":\"queued\"}}",
+          "http_code": 200
+        }
+      },
+      "created_at": "2026-12-25T13:17:06Z"
+    },
+    "https://wztj.893810.xyz/posts/2026-12-25-%E7%BD%97%E6%91%A9%E8%A1%8D%E9%82%A3-%E4%BC%A0%E5%A5%87%E5%B4%9B%E8%B5%B7/": {
+      "title": "罗摩衍那：传奇崛起",
+      "source": "高分推荐",
+      "date": "2026-12-25",
+      "file": "2026-12-25-罗摩衍那-传奇崛起.md",
+      "platforms": {
+        "baijiahao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-25T13:17:09Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"baijiahao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"eb345bde-e273-40b3-a60e-40d181ca6ed1\",\"status\":\"queued\"}}",
+          "http_code": 200
+        },
+        "toutiao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-25T13:17:10Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"toutiao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"3cf1db5b-c77e-441d-b72a-c09ba82efabc\",\"status\":\"queued\"}}",
+          "http_code": 200
+        }
+      },
+      "created_at": "2026-12-25T13:17:06Z"
+    },
+    "https://wztj.893810.xyz/posts/2026-12-25-%E6%97%A0%E5%A4%84%E5%AE%89%E6%94%BE%E6%88%91%E7%9A%84%E5%8F%8C%E7%9C%BC/": {
+      "title": "无处安放我的双眼",
+      "source": "高分推荐",
+      "date": "2026-12-25",
+      "file": "2026-12-25-无处安放我的双眼.md",
+      "platforms": {
+        "baijiahao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-25T13:17:11Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"baijiahao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"12ed6934-4139-4cac-ae8f-e58fdd51ca69\",\"status\":\"queued\"}}",
+          "http_code": 200
+        },
+        "toutiao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-25T13:17:11Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"toutiao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"7d73c5ed-a30d-4f44-a810-9f6971b160c0\",\"status\":\"queued\"}}",
+          "http_code": 200
+        }
+      },
+      "created_at": "2026-12-25T13:17:06Z"
+    },
+    "https://wztj.893810.xyz/posts/2026-12-25-%E6%88%91%E4%BB%AC%E4%B8%8D%E6%98%AF%E4%BB%80%E4%B9%88/": {
+      "title": "我们不是什么",
+      "source": "高分推荐",
+      "date": "2026-12-25",
+      "file": "2026-12-25-我们不是什么.md",
+      "platforms": {
+        "baijiahao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-25T13:17:12Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"baijiahao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"d651aca0-5b1b-40fd-a114-650aa1b1516d\",\"status\":\"queued\"}}",
+          "http_code": 200
+        },
+        "toutiao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-25T13:17:13Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"toutiao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"5cf553c1-b1fc-4810-88d2-fa671d2c3131\",\"status\":\"queued\"}}",
+          "http_code": 200
+        }
+      },
+      "created_at": "2026-12-25T13:17:06Z"
+    },
+    "https://wztj.893810.xyz/posts/2026-12-25-%E5%85%8B%E9%87%8C%E5%A4%AB-%E5%B8%83%E6%96%AF%E7%9A%84%E6%83%8A%E9%99%A9%E5%86%8D%E5%86%92%E9%99%A9/": {
+      "title": "克里夫·布斯的惊险再冒险",
+      "source": "高分推荐",
+      "date": "2026-12-25",
+      "file": "2026-12-25-克里夫-布斯的惊险再冒险.md",
+      "platforms": {
+        "baijiahao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-25T13:17:13Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"baijiahao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"ca19832a-5940-4ddd-936e-fc8f8cc59ea8\",\"status\":\"queued\"}}",
+          "http_code": 200
+        },
+        "toutiao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-25T13:17:14Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"toutiao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"0d9411b3-79b0-45d5-a446-3f459a4c185c\",\"status\":\"queued\"}}",
+          "http_code": 200
+        }
+      },
+      "created_at": "2026-12-25T13:17:06Z"
     }
   },
-  "updated_at": "2026-12-24T05:18:11Z"
+  "updated_at": "2026-12-25T13:17:14Z"
 }
