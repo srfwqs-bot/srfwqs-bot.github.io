@@ -15248,7 +15248,30 @@
         }
       },
       "created_at": "2026-12-25T13:17:06Z"
+    },
+    "https://wztj.893810.xyz/posts/2026-12-28-%E5%85%BB%E8%9C%82%E4%BA%BA2/": {
+      "title": "养蜂人2",
+      "source": "即将上映",
+      "date": "2026-12-28",
+      "file": "2026-12-28-养蜂人2.md",
+      "platforms": {
+        "baijiahao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-28T05:15:03Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"baijiahao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"b796ca7a-1559-43af-9576-b0d4e88d7812\",\"status\":\"queued\"}}",
+          "http_code": 200
+        },
+        "toutiao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-28T05:15:03Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"toutiao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"dc623c10-c9ec-4a68-a550-8fb98afe18ec\",\"status\":\"queued\"}}",
+          "http_code": 200
+        }
+      },
+      "created_at": "2026-12-28T05:15:01Z"
     }
   },
-  "updated_at": "2026-12-25T13:17:14Z"
+  "updated_at": "2026-12-28T05:15:03Z"
 }
