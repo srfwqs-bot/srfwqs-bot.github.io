@@ -15363,7 +15363,30 @@
         }
       },
       "created_at": "2026-12-30T05:26:58Z"
+    },
+    "https://wztj.893810.xyz/posts/2026-12-30-%E6%88%91%E7%88%B12026/": {
+      "title": "我爱2026",
+      "source": "热映",
+      "date": "2026-12-30",
+      "file": "2026-12-30-我爱2026.md",
+      "platforms": {
+        "baijiahao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-30T13:49:22Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"baijiahao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"12163d15-a4f0-48ff-806a-e3777a9db92a\",\"status\":\"queued\"}}",
+          "http_code": 200
+        },
+        "toutiao": {
+          "status": "success",
+          "last_attempt_at": "2026-12-30T13:49:23Z",
+          "attempts": 1,
+          "message": "{\"ok\":true,\"platform\":\"toutiao\",\"accepted\":true,\"bridge\":{\"ok\":true,\"accepted\":true,\"task_id\":\"faa72e83-3711-4744-96cc-8ef433d4cada\",\"status\":\"queued\"}}",
+          "http_code": 200
+        }
+      },
+      "created_at": "2026-12-30T13:49:21Z"
     }
   },
-  "updated_at": "2026-12-30T05:27:02Z"
+  "updated_at": "2026-12-30T13:49:23Z"
 }
